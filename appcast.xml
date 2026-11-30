@@ -154,6 +154,29 @@
                        length="9743905"
                        type="application/octet-stream"/>
         </item>
+        <item>
+            <title>Operator 0.7.0</title>
+            <pubDate>Mon, 30 Nov 2026 15:55:04 -0500</pubDate>
+            <sparkle:version>0.7.0</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>What's New</h2>
+                <h3>New</h3>
+                <ul>
+                <li>Copy a saved connection's string; pairs split on Return (#28)</li>
+                <li>Import connections from a Studio 3T URI export (#27)</li>
+                </ul>
+                <h3>Fixes</h3>
+                <ul>
+                <li>Undo after Run, and pair quotes and brackets as typed (#26)</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/dhpatel02/operator-releases/releases/download/v0.7.0/Operator-0.7.0-arm64.zip"
+                       sparkle:edSignature="+VY4b8W0I6MhzsOTKLY6XM7X5/hGxkAbLdTyNPNUlKVADbUSChH3MjBvrJK7B8AfDLvBnxgD00m/+6RhB1m7Dw=="
+                       length="9752610"
+                       type="application/octet-stream"/>
+        </item>
         <!-- APPCAST_ITEMS -->
     </channel>
 </rss>

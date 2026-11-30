@@ -53,6 +53,9 @@ After that, Operator opens like any other app and updates itself.
 - **Sidebar:** saved connections in folders, each with a color, and the open connections with
   their databases and collections. The eject button on the Open heading disconnects them all;
   right-click a connection and choose **Disconnect Others** to keep only that one.
+  Right-click a saved connection to copy its connection string: **Copy Connection String**
+  leaves the password and any other secret out, to share; **Copy Connection String with
+  Password** keeps them.
   ⌘K searches every open connection's collections.
 - **Collection tab:**
   - **Documents** as cards, a table, JSON or a key/value tree, paged from the server.
@@ -72,10 +75,16 @@ After that, Operator opens like any other app and updates itself.
     for more, or ⌘-click a card, then choose **Save → Save N Selected as JSON…** or **CSV…**.
 - **Import & Export Connections** (File menu): bring your saved connections over from MongoDB
   Compass (in Compass: File → Export Saved Connections), or export Operator's for Compass.
-  Passwords and other secrets come and go only encrypted with a passphrase you choose.
+  With Compass, passwords and other secrets come and go only encrypted with a passphrase you
+  choose. Studio 3T's export of connections as URIs (a `.uri` file) imports too, each
+  connection into its Studio 3T folder. Studio 3T writes passwords into that file as plain
+  text when it includes them, so delete the file once it is imported. Type a password it left
+  out in the preview: a connection imported without one is saved, but cannot sign in until it
+  is added again with its password.
 - **Shell:** a mongosh-style JavaScript editor with completions for the shell's methods,
   operators, collection names and field names. ⌘⏎ runs the statement at the caret, ⇧⌘⏎ runs
-  them all, and each result gets a tab of its own.
+  them all, and each result gets a tab of its own. Quotes and brackets close themselves as you
+  type, and ⌘Z still undoes your typing after you run the query.
 - **Read-only by default:** while a connection is read-only, the shell refuses anything that
   writes before it reaches the server, and Import is off. Change the default in **Settings**.
 - **Monitor tab:** what the server is running, its operation counters and storage, and slow
