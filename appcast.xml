@@ -187,8 +187,20 @@
                 <h2>What's New</h2>
                 <h3>Performance</h3>
                 <ul>
-                <li>Draw only what is in view and do less work per frame (#29)</li>
+                <li>The saved connections list draws only the rows in view. With 2,000 saved connections, the app's work for each frame of scrolling went from about 3.6 ms to under 0.1 ms, and for each frame of typing a search from 3.3 ms to 0.7 ms.</li>
+                <li>Result cards and the tree view lay out only what is in view: the app's work for each frame of scrolling results is 40 to 55% less.</li>
+                <li>Moving the pointer over parts of the window that don't react to it no longer redraws the window.</li>
+                <li>Typing in large scripts is faster: syntax colors are updated only around the edit, and matching brackets are found quickly. In a 1 MiB script, the app's work for each keystroke went from 8.7 ms to 4.9 ms.</li>
+                <li>The command bar opens without a pause: the app's work for its first frame went from 10 ms to 1.5 ms. The first search in the sidebar is quicker too.</li>
+                <li>Text with very many different characters on screen no longer makes every frame draw all of its text again.</li>
+                <li>Oracle Autonomous JSON Database: the first look at a collection or object is faster. Dictionary queries now send their values separately, so the database compiles each query once rather than once per name, about 54 ms less per lookup. Explain's SQL Monitor report for a find takes one round trip less.</li>
+                <li>The app is smaller, 17.4 MB instead of 24.8 MB, and release builds are optimized as a whole program, for about 18% less of the app's work per frame.</li>
                 </ul>
+                <h3>Fixes</h3>
+                <ul>
+                <li>A saved connection's name with no place to break, such as a host name, now wraps in the sidebar instead of running past its edge.</li>
+                </ul>
+                All of these came in #29. Times measured on an Apple M1 Pro.
             ]]></description>
             <enclosure url="https://github.com/dhpatel02/operator-releases/releases/download/v0.7.1/Operator-0.7.1-arm64.zip"
                        sparkle:edSignature="8zguVyiK1/+SALtxK+RH4Kt915b4wWtNJ0TIstOWZ22BePUr2ld0O4deuPpLLwMKmAwWIu2UGbT9WZz+zT3RAg=="
