@@ -177,6 +177,24 @@
                        length="9752610"
                        type="application/octet-stream"/>
         </item>
+        <item>
+            <title>Operator 0.7.1</title>
+            <pubDate>Wed, 02 Dec 2026 13:52:38 -0500</pubDate>
+            <sparkle:version>0.7.1</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <h2>What's New</h2>
+                <h3>Performance</h3>
+                <ul>
+                <li>Draw only what is in view and do less work per frame (#29)</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/dhpatel02/operator-releases/releases/download/v0.7.1/Operator-0.7.1-arm64.zip"
+                       sparkle:edSignature="8zguVyiK1/+SALtxK+RH4Kt915b4wWtNJ0TIstOWZ22BePUr2ld0O4deuPpLLwMKmAwWIu2UGbT9WZz+zT3RAg=="
+                       length="8529734"
+                       type="application/octet-stream"/>
+        </item>
         <!-- APPCAST_ITEMS -->
     </channel>
 </rss>
