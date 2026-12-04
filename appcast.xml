@@ -237,9 +237,12 @@
                 <h2>What's New</h2>
                 <h3>Fixes</h3>
                 <ul>
-                <li>Take ui 5385163, so a click selects no stray text (#36)</li>
-                <li>Vim keys' Esc in documents, clicks and the mode line (#35)</li>
+                <li>A click in a script, query or document editor no longer selects text, and with Vim keys on it no longer starts visual mode. A drag that gives an editor focus keeps the text it selects, and a quick tap on a trackpad places the caret.</li>
+                <li>With Vim keys on, Esc in the document editor while a script runs leaves insert or visual mode, and the script runs on; a second Esc stops it, as in the script editor.</li>
+                <li>With Vim keys on, keys typed toward a command, such as a <code>d</code> waiting for its motion, are dropped when you click away from the editor, instead of acting when you come back.</li>
+                <li>With Vim keys on, the mode line under the editor no longer leaves the results less room when the editor is dragged as tall as it goes.</li>
                 </ul>
+                These came in #35 and #36.
             ]]></description>
             <enclosure url="https://github.com/dhpatel02/operator-releases/releases/download/v0.8.1/Operator-0.8.1-arm64.zip"
                        sparkle:edSignature="De9Qjz7DdZCNNRfay2wAHeUCOpzQHQ2a0KIDrna2yoJ5ShF5T94q23udC+aLmHKo+D8n/Lt1OeCq4LM6Vb9yDA=="
