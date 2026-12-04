@@ -85,6 +85,11 @@ After that, Operator opens like any other app and updates itself.
   operators, collection names and field names. ⌘⏎ runs the statement at the caret, ⇧⌘⏎ runs
   them all, and each result gets a tab of its own. Quotes and brackets close themselves as you
   type, and ⌘Z still undoes your typing after you run the query.
+- **Vim keys:** turn on **Vim keys in the editors** in **Settings** to edit scripts, queries
+  and documents as in Vim. The editors start in normal mode, with a block caret; `i`, `a` or
+  `o` start typing, and Esc goes back. Motions, counts, `d`, `c`, `y`, `p`, text objects such
+  as `ci"` and `di{`, visual mode, `u`, Ctrl-R and `.` work as in Vim. Under the editor, the
+  mode shows, with the keys of a command typed so far.
 - **Read-only by default:** while a connection is read-only, the shell refuses anything that
   writes before it reaches the server, and Import is off. Change the default in **Settings**.
 - **Monitor tab:** what the server is running, its operation counters and storage, and slow
@@ -118,6 +123,8 @@ error, which names what is missing.
 | ⌘⏎ | Run the statement at the caret |
 | ⇧⌘⏎ | Run every statement |
 | ⌘R | Run again |
+| F5 | Run the whole script, the query or the pipeline, as in Studio 3T |
+| F6 / F9 | Run the statement at the caret / the selection, as in Studio 3T |
 | Esc | Stop a running query |
 | ⌘F / ⌘G | Find in the results / the next match |
 | ⌘T | New shell |
@@ -127,7 +134,8 @@ error, which names what is missing.
 | ⌘K | Command bar: find a collection or a tab |
 | ⌘, | Settings |
 
-**Settings** lists the shortcuts too.
+**Settings** lists the shortcuts too. On a Mac keyboard, hold Fn with F5, F6 and F9, unless
+**Use F1, F2, etc. keys as standard function keys** is on in System Settings → Keyboard.
 
 ## Your data
 
