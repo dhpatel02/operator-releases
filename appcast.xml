@@ -217,8 +217,10 @@
                 <h2>What's New</h2>
                 <h3>New</h3>
                 <ul>
-                <li>Vim keys in the editors, and Studio 3T's run keys (#33)</li>
+                <li><b>Vim keys.</b> Turn on <b>Vim keys in the editors</b> in Settings to edit scripts, a collection's query bar and documents with Vim's keys. The editors start in normal mode, with a block caret: <code>i</code>, <code>a</code> or <code>o</code> start typing, and Esc goes back. Counts, motions such as <code>w</code>, <code>b</code>, <code>e</code>, <code>0</code>, <code>$</code>, <code>gg</code>, <code>G</code>, <code>f</code>, <code>t</code> and <code>%</code>, the operators <code>d</code>, <code>c</code>, <code>y</code>, <code>&gt;</code> and <code>&lt;</code> with text objects such as <code>ciw</code>, <code>ci"</code> and <code>di{</code>, visual and visual line mode, <code>p</code>, <code>u</code>, Ctrl-R and <code>.</code> work as in Vim, and ⌘Z undoes the same changes as <code>u</code>. The mode shows under the editor. While a script runs, Esc first leaves insert or visual mode, and a second Esc stops the script. There is no <code>/</code> search or <code>:</code> command line yet.</li>
+                <li><b>Studio 3T's run keys.</b> F5 runs the whole script, the query or the pipeline, F6 the statement at the caret, and F9 the selection, as in Studio 3T. On a Mac keyboard, hold Fn with them, unless <b>Use F1, F2, etc. keys as standard function keys</b> is on in System Settings → Keyboard.</li>
                 </ul>
+                Both came in #33.
             ]]></description>
             <enclosure url="https://github.com/dhpatel02/operator-releases/releases/download/v0.8.0/Operator-0.8.0-arm64.zip"
                        sparkle:edSignature="cum9szlEuTLQ++roQBaMWdSDN+rckIxwTaNwfm7EDt/IuXl8MqnyFXaGSiZ5cK0ad2ia96DIAVmND2mjSMTKCg=="
